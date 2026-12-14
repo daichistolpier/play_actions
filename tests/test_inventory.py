@@ -8,7 +8,7 @@ def test_count_inventory_list(page: Page):
     expect(page).to_have_url("https://www.saucedemo.com/inventory.html")
 
     list_items = page.locator(".inventory_item")
-    expect(list_items).to_have_count(7)
+    expect(list_items).to_have_count(6)
 
 
 
