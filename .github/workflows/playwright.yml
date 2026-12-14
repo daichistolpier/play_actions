@@ -43,17 +43,16 @@ jobs:
       - name: Run Playwright tests
         run: pytest -v
 
-      - name: Upload HTML report
+      - name: Upload Playwright Artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-html-report
-          path: reports/report.html
+          name: playwright-tests-artifacts
+          path: |
+            reports/report.html
+            test-results/
           retention-days: 7
-
-
-
-
+          if-no-files-found: warn
 
 
           
